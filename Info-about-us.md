@@ -1,4 +1,4 @@
-# Welcome to the proyecto-videojuego-team6 wiki!
+# Welcome to the ShutterEarth wiki!
 
 Este proyecto es para la asignatura Tecnología de Videojuegos de la UAH, la misión del equipo es crear un videojuego lo más creativo y divertido posible dentro de la limitación temporal que el curso ofrece.
 La idea es aplicar toda la teoría vista en clase a cerca de como trabajaría un equipo profrsional dedicado al diseño de videojuegos.
