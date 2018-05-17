@@ -7,5 +7,7 @@ Se comenta brevemente las herramientas de creación propia utilizadas para el de
 
 Incluimos los programas que hemos utilizado y algunas decisiones tomadas durante el desarrollo.
 
+[Memoria](https://github.com/TecnologiaVideojuegos/proyecto-videojuego-team6/blob/master/Documentacion/MEMORIAS/MEMORIA.pdf)
+
 
 
