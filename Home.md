@@ -4,4 +4,5 @@
 
 [Juego Completo](https://github.com/TecnologiaVideojuegos/proyecto-videojuego-team6/tree/master/Programacion/Pruebas/AliensDriveMeCrazy)
 
+[Memoria](https://github.com/TecnologiaVideojuegos/proyecto-videojuego-team6/blob/master/Documentacion/MEMORIAS/MEMORIA.pdf)
 
